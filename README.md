@@ -13,7 +13,7 @@ The project was developed by a team of three students and involved building a we
 ## My Contribution
 
 ### Customer Management
-- Developed customer registration and login functionality.
+- Developed user registration and login functionality.
 - Created customer forms and implemented their functionality using C#.
 - Added input validation for customer details, including names, email addresses, phone numbers and passwords.
 - Implemented password hashing before storing customer passwords.
